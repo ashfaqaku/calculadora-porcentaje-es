@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Porcentaje - Calcula porcentajes en línea gratis</title>
+    <meta name="description" content="Calculadora de porcentaje gratuita en español. Calcula cuánto es X% de Y, qué porcentaje es X de Y, y el aumento o reducción porcentual de X a Y. Rápido, fácil y apto para móviles.">
+    <meta name="theme-color" content="#2563eb">
+    <meta property="og:title" content="Calculadora de Porcentaje - Calcula porcentajes en línea gratis">
+    <meta property="og:description" content="Calculadora de porcentaje gratuita en español. Calcula porcentajes, aumentos y reducciones de forma rápida y sencilla.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Calculadora de Porcentaje">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📊%3C/text%3E%3C/svg%3E">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Calculadora de Porcentaje",
+        "applicationCategory": "Calculator",
+        "description": "Calculadora de porcentaje gratuita en español para calcular cuánto es X% de Y, qué porcentaje es X de Y, y el aumento o reducción porcentual de X a Y.",
+        "url": "https://example.com/calculadora-porcentaje",
+        "author": {
+            "@type": "Organization",
+            "name": "Calculadora de Porcentaje"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+        },
+        "operatingSystem": "Web",
+        "browserRequirements": "Navegador web moderno con JavaScript habilitado"
+    }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Calculadora de Porcentaje</h1>
+            <p class="tagline">Calcula porcentajes, aumentos y reducciones de forma rápida y sencilla en español.</p>
+        </div>
+    </header>
+
+    <section class="intro container">
+        <p>¿Necesitas calcular un porcentaje? Nuestra calculadora te ayuda a resolver tres tipos de cálculos porcentuales de forma instantánea. Solo introduces los valores y obtienes el resultado al momento, sin complicaciones y totalmente gratis.</p>
+    </section>
+
+    <main class="container">
+        <!-- Calculadora 1: ¿Cuánto es X% de Y? -->
+        <section class="calculator-card" id="calc-1">
+            <h2>¿Cuánto es X% de Y?</h2>
+            <p class="calc-desc">Descubre cuánto representa un porcentaje sobre un valor total. Ejemplo: el 20 % de 200 es 40.</p>
+
+            <div class="form-group">
+                <label for="p1-porcentaje">Porcentaje (%)</label>
+                <input type="number" id="p1-porcentaje" placeholder="Ej: 20" step="any" aria-label="Porcentaje">
+            </div>
+
+            <div class="form-group">
+                <label for="p1-valor">Valor total (Y)</label>
+                <input type="number" id="p1-valor" placeholder="Ej: 200" step="any" aria-label="Valor total">
+            </div>
+
+            <div class="button-group">
+                <button type="button" id="p1-calcular" class="btn btn-primary">Calcular</button>
+                <button type="button" id="p1-limpiar" class="btn btn-secondary">Limpiar</button>
+            </div>
+
+            <div id="p1-error" class="error-message" role="alert" aria-live="polite"></div>
+            <div id="p1-resultado" class="resultado" aria-live="polite"></div>
+        </section>
+
+        <!-- Calculadora 2: ¿Qué porcentaje es X de Y? -->
+        <section class="calculator-card" id="calc-2">
+            <h2>¿Qué porcentaje es X de Y?</h2>
+            <p class="calc-desc">Descubre qué porcentaje representa una parte sobre el total. Ejemplo: 50 es el 25 % de 200.</p>
+
+            <div class="form-group">
+                <label for="p2-x">Parte (X)</label>
+                <input type="number" id="p2-x" placeholder="Ej: 50" step="any" aria-label="Parte">
+            </div>
+
+            <div class="form-group">
+                <label for="p2-y">Valor total (Y)</label>
+                <input type="number" id="p2-y" placeholder="Ej: 200" step="any" aria-label="Valor total">
+            </div>
+
+            <div class="button-group">
+                <button type="button" id="p2-calcular" class="btn btn-primary">Calcular</button>
+                <button type="button" id="p2-limpiar" class="btn btn-secondary">Limpiar</button>
+            </div>
+
+            <div id="p2-error" class="error-message" role="alert" aria-live="polite"></div>
+            <div id="p2-resultado" class="resultado" aria-live="polite"></div>
+        </section>
+
+        <!-- Calculadora 3: Aumento/reducción porcentual de X a Y -->
+        <section class="calculator-card" id="calc-3">
+            <h2>¿Cuál es el aumento o reducción porcentual de X a Y?</h2>
+            <p class="calc-desc">Calcula el cambio porcentual entre dos valores. Ejemplo: de 100 a 120 es un aumento del 20 %. De 100 a 80 es una reducción del 20 %.</p>
+
+            <div class="form-group">
+                <label for="p3-x">Valor inicial (X)</label>
+                <input type="number" id="p3-x" placeholder="Ej: 100" step="any" aria-label="Valor inicial">
+            </div>
+
+            <div class="form-group">
+                <label for="p3-y">Valor final (Y)</label>
+                <input type="number" id="p3-y" placeholder="Ej: 120" step="any" aria-label="Valor final">
+            </div>
+
+            <div class="button-group">
+                <button type="button" id="p3-calcular" class="btn btn-primary">Calcular</button>
+                <button type="button" id="p3-limpiar" class="btn btn-secondary">Limpiar</button>
+            </div>
+
+            <div id="p3-error" class="error-message" role="alert" aria-live="polite"></div>
+            <div id="p3-resultado" class="resultado" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="copyright">&copy; 2024 Calculadora de Porcentaje. Todos los derechos reservados.</p>
+            <nav class="footer-links">
+                <a href="#" aria-label="Calculadora de Descuento">Calculadora de Descuento</a>
+                <a href="#" aria-label="Calculadora de Propina">Calculadora de Propina</a>
+                <a href="#" aria-label="Calculadora de IVA">Calculadora de IVA</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
