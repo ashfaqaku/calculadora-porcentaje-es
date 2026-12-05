@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Calculadora de Porcentaje</title>
+    <meta name="description" content="Contacto: Escríbenos a contacto@calculadora-porcentaje.es o utiliza nuestro formulario de contacto para dudas, sugerencias o soporte.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Calculadora de Porcentaje</h1>
+            <p class="tagline">Calcula porcentajes, aumentos y reducciones de forma rápida y sencilla en español.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="calculator-card">
+            <h1>Contacto</h1>
+            <p>¿Tienes una pregunta, sugerencia o necesitas ayuda con nuestras calculadoras? Escríbenos y te responderemos lo antes posible.</p>
+
+            <h2>Envíanos un mensaje</h2>
+            <p>Como este es un sitio estático, el formulario se abrirá en tu programa de correo electrónico predeterminado:</p>
+
+            <form action="mailto:contacto@calculadora-porcentaje.es" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escríbenos tu consulta aquí..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+
+            <div class="contact-info" style="margin-top: 20px; padding: 16px; background-color: #eff6ff; border-radius: 8px; border: 1px solid #bfdbfe;">
+                <p><strong>Correo directo:</strong> <a href="mailto:contacto@calculadora-porcentaje.es">contacto@calculadora-porcentaje.es</a></p>
+                <p>Respondemos normalmente en un plazo de 24 a 48 horas hábiles.</p>
+            </div>
+
+            <p><a href="index.html" class="btn btn-secondary" style="display: inline-block; margin-top: 16px;">← Volver al inicio</a></p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="copyright">&copy; 2024 Calculadora de Porcentaje. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
